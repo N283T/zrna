@@ -1,5 +1,7 @@
 # zrna
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25599967.svg)](https://doi.org/10.5281/zenodo.25599967)
+
 Pure-Zig (`0.17.1`) **Turner 2004 / ViennaRNA-compatible RNA secondary structure folding, energy evaluation, McCaskill partition function, MEA, and inverse design engine**, with **pure Lean 4 formal verification** of core DP invariants.
 
 Zero Python or C runtime dependencies. Supports FASTA, plain text, stdin, and transparent `.gz`/`.zst`/`.lz4` input via [`zbiokit-commons`](https://github.com/N283T/zbiokit-commons).
