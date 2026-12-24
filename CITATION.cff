@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "zrna"
+abstract: "Clean-room pure-Zig Turner 2004 / ViennaRNA-compatible RNA secondary structure folding, McCaskill partition function, MEA, and inverse design engine with runtime .par parameter loading and Lean 4 formal proofs."
+authors:
+  - family-names: "Nagae"
+    given-names: "Tsubasa"
+    orcid: "https://orcid.org/0009-0003-2202-8741"
+    affiliation: "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University"
+version: "0.1.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/N283T/zrna"
+keywords:
+  - rna
+  - secondary-structure
+  - bioinformatics
+  - formal-verification
+  - lean4
+  - zig

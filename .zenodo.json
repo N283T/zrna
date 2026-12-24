@@ -1,0 +1,22 @@
+{
+  "title": "zrna",
+  "description": "<p>Clean-room pure-Zig Turner 2004 / ViennaRNA-compatible RNA secondary structure folding, McCaskill partition function, MEA, and inverse design engine with runtime .par parameter loading and Lean 4 formal proofs.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Nagae, Tsubasa",
+      "affiliation": "Artificial Intelligence Research Center (AIRC), National Institute of Advanced Industrial Science and Technology (AIST); Graduate School of Medical Life Science, Yokohama City University",
+      "orcid": "0009-0003-2202-8741"
+    }
+  ],
+  "keywords": [
+    "rna",
+    "secondary-structure",
+    "bioinformatics",
+    "formal-verification",
+    "lean4",
+    "zig"
+  ]
+}

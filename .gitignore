@@ -1,0 +1,9 @@
+zig-out/
+.zig-cache/
+zig-pkg/
+__pycache__/
+*.pyc
+.DS_Store
+*.fa.gz
+*.fasta.gz
+*.bpp
